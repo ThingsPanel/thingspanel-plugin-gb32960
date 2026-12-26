@@ -3,7 +3,7 @@ package main
 import (
 	"context"
 	"fmt"
-	"github.com/ThingsPanel/thingspanel-connector-kit/connectors/gb32960/internal/gb2016"
+	"github.com/ThingsPanel/thingspanel-plugin-gb32960/internal/gb2016"
 	"io"
 	"os"
 	"path/filepath"

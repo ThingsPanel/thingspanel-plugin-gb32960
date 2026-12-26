@@ -1,4 +1,4 @@
-module github.com/ThingsPanel/thingspanel-connector-kit/connectors/gb32960
+module github.com/ThingsPanel/thingspanel-plugin-gb32960
 
 go 1.22
 

@@ -8,7 +8,7 @@ import (
 	"net"
 	"time"
 
-	"github.com/ThingsPanel/thingspanel-connector-kit/connectors/gb32960/internal/gb2016"
+	"github.com/ThingsPanel/thingspanel-plugin-gb32960/internal/gb2016"
 )
 
 // collectStream consumes original GB32960 bytes from a trusted raw TCP mirror.
